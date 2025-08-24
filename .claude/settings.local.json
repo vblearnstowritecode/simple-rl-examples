@@ -1,0 +1,8 @@
+{
+  "outputStyle": "Learning",
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:medium.com)"
+    ]
+  }
+}
